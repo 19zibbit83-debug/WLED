@@ -106,6 +106,7 @@ If WLED brightens up your day, you can send a gift to its individual maintainers
 
 ---
 
+ 
 *Disclaimer:*
 
 If you are prone to photosensitive epilepsy, we recommend you do **not** use this software.  
